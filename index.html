@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Task: Lists, Tables &amp; Forms</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+            margin: 40px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        /* Main Heading */
+
+        .main-title {
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        .main-title span:first-child {
+            color: #1f5f9a;
+        }
+
+        .main-title span:last-child {
+            color: #c15c0f;
+        }
+
+        hr {
+            border: none;
+            border-top: 2px solid #ccc;
+            margin: 15px 0 15px 0;
+        }
+
+        /* Section headings */
+
+        .section-title {
+            color: #1f5f9a;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        /* Ordered list */
+
+        ol {
+            font-size: 20px;
+            margin-left: 40px;
+            line-height: 1.8;
+        }
+
+        /* Table styling */
+
+        .table-wrapper {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 420px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        th {
+            background: #1f5f9a;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #2a5c85;
+        }
+
+        /* Form Section Layout */
+
+        .form-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-top: 20px;
+        }
+
+        .field-list {
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .form-box {
+            border: 1px solid #aaa;
+            padding: 20px;
+            width: 340px;
+            background: #fff;
+        }
+
+        .form-box h3 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .form-box label {
+            font-weight: bold;
+        }
+
+        .form-box input,
+        .form-box textarea {
+            width: 100%;
+            padding: 6px;
+            margin: 6px 0 12px 0;
+        }
+
+        button {
+            background: #1f5f9a;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #17466f;
+        }
+
+        .footer-text {
+            text-align: center;
+            font-style: italic;
+            font-size: 20px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="main-title">
+            <span>HTML TASK:</span>
+            <span> Lists, Tables &amp; Forms</span>
+        </h1>
+
+        <hr>
+
+        <!-- Section 1 -->
+
+        <h2 class="section-title">1. Create a List</h2>
+        <hr>
+
+        <p class="description">
+            Create an ordered list of <b><i>“Steps to Make a Sandwich”</i></b>:
+        </p>
+
+        <ol>
+            <li>Gather Ingredients</li>
+            <li>Spread the Condiments</li>
+            <li>Add the Fillings</li>
+            <li>Put the Sandwich Together</li>
+        </ol>
+
+        <hr>
+
+        <!-- Section 2 -->
+
+        <h2 class="section-title">2. Build a Table</h2>
+        <hr>
+
+        <p class="description">
+            Create a table showing <b><i>“Student Grades”</i></b>:
+        </p>
+
+        <div class="table-wrapper">
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Subject</th>
+                    <th>Grade</th>
+                </tr>
+
+                <tr>
+                    <td>John</td>
+                    <td>Math</td>
+                    <td>A</td>
+                </tr>
+
+                <tr>
+                    <td>Sarah</td>
+                    <td>Science</td>
+                    <td>B+</td>
+                </tr>
+
+                <tr>
+                    <td>Mike</td>
+                    <td>History</td>
+                    <td>C</td>
+                </tr>
+
+            </table>
+        </div>
+
+        <hr>
+
+        <!-- Section 3 -->
+
+        <h2 class="section-title">3. Create a Form</h2>
+        <hr>
+
+        <p class="description">
+            Design a <b><i>“Contact Us”</i></b> form with the following fields:
+        </p>
+
+        <div class="form-section">
+
+            <div class="field-list">
+                <ul>
+                    <li>Name</li>
+                    <li>Email</li>
+                    <li>Message</li>
+                    <li>Submit Button</li>
+                </ul>
+            </div>
+
+            <div class="form-box">
+
+                <h3>Contact Us</h3>
+
+                <form>
+
+                    <label>Name:</label>
+                    <input type="text">
+
+                    <label>Email:</label>
+                    <input type="email">
+
+                    <label>Message:</label>
+                    <textarea rows="4"></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="footer-text">
+            Complete all tasks using proper HTML!
+        </p>
+
+        <hr>
+    </div>
+
+</body>
+
+</html>
